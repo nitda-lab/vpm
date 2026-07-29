@@ -23,6 +23,24 @@
             "Assets\\FaceMake\\Fonts": "59bfdfa69c167564aa64034cc7caefae"
           },
           "vpmDependencies": {}
+        },
+        "1.1.1": {
+          "name": "com.summerlab.facemake",
+          "displayName": "FaceMake",
+          "version": "1.1.1",
+          "unity": "2022.3",
+          "description": "Sorts an avatar's face blend shapes by facial part and lets you tune them against a live preview, without leaving the window.",
+          "author": {
+            "name": "summer_sugoi",
+            "url": "https://summerlab.booth.pm/"
+          },
+          "url": "https://github.com/nitda-lab/vpm/releases/download/facemake-1.1.1/com.summerlab.facemake-1.1.1.zip",
+          "repo": "https://nitda-lab.github.io/vpm/vpm.json",
+          "legacyFolders": {
+            "Assets\\FaceMake\\Editor": "98897fff63f531e45b315fb396969d90",
+            "Assets\\FaceMake\\Fonts": "59bfdfa69c167564aa64034cc7caefae"
+          },
+          "vpmDependencies": {}
         }
       }
     }
